@@ -93,6 +93,11 @@ If a tool call returns `401 unauthorized`, the API key was revoked or regenerate
 - Timeouts default to 20s with `Retry-After` honored on 429.
 - `fetch` is called with `redirect: "manual"`; redirects fail closed.
 
+## Architecture
+
+See the [architecture overview](docs/architecture.md) for the system boundaries,
+tool surface, authentication model, data handling, and known limitations.
+
 ## Development
 
 ```sh
